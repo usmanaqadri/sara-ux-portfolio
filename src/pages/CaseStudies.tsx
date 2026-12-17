@@ -41,13 +41,11 @@ const CASE_STUDIES: CaseStudy[] = [
     tags: ["Government", "Public Health", "Generative"],
     image: healthyPeople2030,
     imageAlt: "Healthy People 2030 homepage with the tagline ‘Building a healthier future for all’",
-    overview:
-      "I led and conducted UX concept testing for the U.S. Office of Disease Prevention and Health Promotion (ODPHP) Healthy People 2030 website, which sets data-driven national objectives to improve health and well-being over the next decade.",
     sections: [
       {
         heading: "Research Objective",
         body: [
-          "The main objectives of this research were to get input on whether the subnational data and navigation elements were clear, relevant, and easy to find."
+          "I led UX concept testing for the U.S. Office of Disease Prevention and Health Promotion’s Healthy People 2030 website, evaluating whether subnational data and navigation were clear, relevant, and easy to find."
         ]
       },
       {
@@ -95,16 +93,14 @@ const CASE_STUDIES: CaseStudy[] = [
       {
         heading: "The Problem",
         body: [
-          "The IRS launched Direct File, a new e-filing system piloted in 2024 for the 2023 tax season (since discontinued). This project focused on evaluating the experience for Spanish-speaking taxpayers, with the goal of identifying usability issues and improving how complex tax concepts were communicated.",
-          "Filing taxes is already complex, and even more so when interfaces are not fully optimized for non-English users, technical tax language is difficult to understand, and users lack clear guidance or progress visibility.",
-          "The IRS needed to ensure that Direct File was accessible, intuitive, and trustworthy for Spanish-speaking users."
+          "The IRS piloted Direct File in 2024 for the 2023 tax season, introducing a new e-filing system. This project evaluated the experience for taxpayers, identifying usability issues related to complex tax language, navigation, and progress visibility to help make tax filing more accessible, intuitive, and trustworthy."
         ]
       },
       {
         heading: "Approach",
         body: [
-          "Methodology: moderated usability testing through 90-minute sessions with Spanish-speaking taxpayers, using scenario-based tasks built on realistic mock tax data.",
-          "What we evaluated: the end-to-end filing experience, comprehension of translated tax terminology, points of confusion, hesitation, or drop-off, and overall user confidence and trust in the system."
+          "Methodology: moderated usability testing through 90-minute sessions with taxpayers, using scenario-based tasks built on realistic mock tax data.",
+          "What we evaluated: the end-to-end filing experience, comprehension of tax terminology, points of confusion, hesitation, or drop-off, and overall user confidence and trust in the system."
         ]
       },
       {
@@ -112,7 +108,7 @@ const CASE_STUDIES: CaseStudy[] = [
         body: [
           "1. Lack of progress visibility increased anxiety. Users were unsure how long the process would take or how far along they were, leading to frustration and uncertainty.",
           "2. No \"Save & Return\" created risk. Participants expressed concern about losing progress, especially given the length and complexity of the process.",
-          "3. Complex tax language reduced comprehension. Even when translated, certain tax concepts (e.g., legal status) were unclear or misinterpreted.",
+          "3. Complex tax language reduced comprehension. Certain tax concepts (e.g., legal status) were unclear or misinterpreted.",
           "4. Users needed contextual help, not just instructions. Participants wanted support in the moment, rather than having to search externally for answers."
         ]
       },
@@ -126,7 +122,7 @@ const CASE_STUDIES: CaseStudy[] = [
       {
         heading: "Challenges",
         body: [
-          "Ensuring accuracy and clarity in Spanish-language research materials; coordinating across multiple stakeholders and timelines for a high-visibility federal project; and designing realistic mock data that accurately reflected tax scenarios."
+          "Ensuring accuracy and clarity in research materials; coordinating across multiple stakeholders and timelines for a high-visibility federal project; and designing realistic mock data that accurately reflected tax scenarios."
         ]
       },
     ]
@@ -216,18 +212,18 @@ export default function CaseStudies() {
         </div>
       </header>
 
-      <main className="max-w-4xl mx-auto px-6 md:px-12 py-16 md:py-24">
+      <main className="max-w-4xl mx-auto px-5 sm:px-6 md:px-12 py-12 sm:py-16 md:py-24">
         <motion.div
           initial="hidden"
           animate="visible"
           variants={STAGGER}
-          className="mb-16"
+          className="mb-12 sm:mb-16"
         >
           <motion.div variants={FADE_UP} className="flex items-center gap-3 mb-6">
             <div className="w-8 h-[1px] bg-accent"></div>
             <span className="text-accent font-medium tracking-wide uppercase text-sm">Case Studies</span>
           </motion.div>
-          <motion.h1 variants={FADE_UP} className="text-4xl md:text-5xl font-serif font-medium mb-4">
+          <motion.h1 variants={FADE_UP} className="text-3xl sm:text-4xl md:text-5xl font-serif font-medium mb-4">
             Selected Work in Depth
           </motion.h1>
           <motion.p variants={FADE_UP} className="text-lg text-muted-foreground max-w-2xl leading-relaxed">
@@ -235,7 +231,7 @@ export default function CaseStudies() {
           </motion.p>
         </motion.div>
 
-        <div className="space-y-32">
+        <div className="space-y-20 sm:space-y-24 md:space-y-32">
           {CASE_STUDIES.map((cs) => (
             <motion.article
               key={cs.id}
@@ -259,13 +255,13 @@ export default function CaseStudies() {
 
               <motion.h2
                 variants={FADE_UP}
-                className={`text-3xl md:text-4xl font-serif font-medium ${cs.id === "improving-taxpayer-experiences" ? "mb-12" : "mb-4"}`}
+                className={`text-2xl sm:text-3xl md:text-4xl font-serif font-medium ${cs.id === "improving-taxpayer-experiences" ? "mb-8 sm:mb-12" : "mb-4"}`}
               >
                 {cs.title}
               </motion.h2>
 
               {cs.overview && (
-                <motion.p variants={FADE_UP} className="text-lg text-muted-foreground leading-relaxed mb-10">
+                <motion.p variants={FADE_UP} className="text-base sm:text-lg text-muted-foreground leading-relaxed mb-8 sm:mb-10">
                   {cs.overview}
                 </motion.p>
               )}
@@ -273,7 +269,13 @@ export default function CaseStudies() {
               {cs.image && (
                 <motion.figure
                   variants={FADE_UP}
-                  className={`mb-12 ${cs.id === "improving-taxpayer-experiences" ? "mx-auto max-w-2xl" : ""}`}
+                  className={`mb-8 sm:mb-12 ${
+                    cs.id === "improving-taxpayer-experiences"
+                      ? "mx-auto max-w-2xl"
+                      : cs.id === "healthy-people-2030"
+                        ? "mx-auto mt-6 max-w-xl"
+                        : ""
+                  }`}
                 >
                   <div className="overflow-hidden bg-muted border border-black">
                     <img src={cs.image} alt={cs.imageAlt ?? ""} className="w-full h-auto block" />
@@ -288,7 +290,7 @@ export default function CaseStudies() {
 
               <motion.dl
                 variants={FADE_UP}
-                className={`grid gap-6 mb-16 pb-12 border-b border-border ${
+                className={`grid gap-5 sm:gap-6 mb-12 sm:mb-16 pb-8 sm:pb-12 border-b border-border ${
                   cs.timeline ? "sm:grid-cols-3" : "sm:grid-cols-2"
                 }`}
               >
@@ -308,7 +310,7 @@ export default function CaseStudies() {
                 )}
               </motion.dl>
 
-              <div className="space-y-12">
+              <div className="space-y-10 sm:space-y-12">
                 {cs.sections.map((section) => (
                   <motion.div key={section.heading} variants={FADE_UP}>
                     <h3 className="text-2xl font-serif font-medium mb-4">{section.heading}</h3>
@@ -333,7 +335,7 @@ export default function CaseStudies() {
           ))}
         </div>
 
-        <div className="mt-32 pt-12 border-t border-border flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+        <div className="mt-20 sm:mt-32 pt-8 sm:pt-12 border-t border-border flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
           <p className="text-base text-muted-foreground italic">Additional work available upon request.</p>
           <Link
             href="/"

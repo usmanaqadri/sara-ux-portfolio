@@ -5,6 +5,7 @@ import path from "path";
 
 export default defineConfig({
   base: "/",
+  assetsInclude: ["**/*.heic"],
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
