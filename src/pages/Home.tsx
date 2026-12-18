@@ -4,8 +4,8 @@ import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import directFileHomepage from "@/assets/direct-file-homepage.png";
 import forsMarshWebsite from "@/assets/fors-marsh-website-home.png";
-import healthyPeople2030 from "@/assets/healthy-people-2030.png";
-import saraCopenhagenClear from "@/assets/sara-copenhagen-original.jpg";
+import healthyPeople2030 from "@/assets/healthy-people-2030-mitchell.png";
+import saraCopenhagenClear from "@/assets/sara-copenhagen-soft.png";
 import saraCakeTile from "@/assets/sara-cake-tile.jpg";
 import saraCoffee from "@/assets/sara-coffee.png";
 import saraBread from "@/assets/sara-bread.png";
@@ -138,12 +138,12 @@ export default function Home() {
               <div className="space-y-6 sm:space-y-7 mb-10 md:mb-16 font-sans text-base md:text-lg leading-relaxed text-foreground">
                 <motion.div variants={FADE_UP} className="grid grid-cols-[3rem_1fr] md:grid-cols-[4rem_1fr] gap-4 items-center">
                   <span aria-hidden="true" className="text-3xl md:text-4xl leading-none">👋</span>
-                  <h1 className="font-sans font-normal">Hi, I’m Sara! I’m a UX Researcher based in VA.</h1>
+                  <h1 className="font-sans font-normal">Hi, I'm Sara! I'm a UX Researcher based in VA.</h1>
                 </motion.div>
                 <motion.div variants={FADE_UP} className="grid grid-cols-[3rem_1fr] md:grid-cols-[4rem_1fr] gap-4 items-start">
                   <img src={phoneIcon} alt="" aria-hidden="true" className="w-10 h-14 md:w-12 md:h-16 mt-1 object-contain" />
                   <p className="font-sans">
-                    I’m passionate about translating user behavior and complex data into human-centered insights that drive better and more <span className="font-semibold text-[#754528]">joyful</span> digital experiences.
+                    I'm passionate about translating user behavior and complex data into human-centered insights that drive better and more <span className="font-semibold text-[#754528]">joyful</span> digital experiences.
                   </p>
                 </motion.div>
                 <motion.div variants={FADE_UP} className="grid grid-cols-[3rem_1fr] md:grid-cols-[4rem_1fr] gap-4 items-start">
@@ -256,7 +256,7 @@ export default function Home() {
                 <div className="aspect-[4/3] overflow-hidden bg-muted relative group cursor-pointer border border-black">
                   <img
                     src={healthyPeople2030}
-                    alt="Healthy People 2030 homepage with the tagline ‘Building a healthier future for all’"
+                    alt="Healthy People 2030 homepage with the tagline 'Building a healthier future for all'"
                     className="w-full h-full object-cover"
                   />
                 </div>

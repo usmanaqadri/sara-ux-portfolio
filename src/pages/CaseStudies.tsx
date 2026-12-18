@@ -40,12 +40,12 @@ const CASE_STUDIES: CaseStudy[] = [
     timeline: "2025",
     tags: ["Government", "Public Health", "Generative"],
     image: healthyPeople2030,
-    imageAlt: "Healthy People 2030 homepage with the tagline ‘Building a healthier future for all’",
+    imageAlt: "Healthy People 2030 homepage with the tagline 'Building a healthier future for all'",
     sections: [
       {
         heading: "Research Objective",
         body: [
-          "I led UX concept testing for the U.S. Office of Disease Prevention and Health Promotion’s Healthy People 2030 website, evaluating whether subnational data and navigation were clear, relevant, and easy to find."
+          "I led UX concept testing for the U.S. Office of Disease Prevention and Health Promotion's Healthy People 2030 website, evaluating whether subnational data and navigation were clear, relevant, and easy to find."
         ]
       },
       {
@@ -269,13 +269,12 @@ export default function CaseStudies() {
               {cs.image && (
                 <motion.figure
                   variants={FADE_UP}
-                  className={`mb-8 sm:mb-12 ${
-                    cs.id === "improving-taxpayer-experiences"
-                      ? "mx-auto max-w-2xl"
-                      : cs.id === "healthy-people-2030"
-                        ? "mx-auto mt-6 max-w-xl"
-                        : ""
-                  }`}
+                  className={`mb-8 sm:mb-12 ${cs.id === "improving-taxpayer-experiences"
+                    ? "mx-auto max-w-2xl"
+                    : cs.id === "healthy-people-2030"
+                      ? "mx-auto mt-6 max-w-xl"
+                      : ""
+                    }`}
                 >
                   <div className="overflow-hidden bg-muted border border-black">
                     <img src={cs.image} alt={cs.imageAlt ?? ""} className="w-full h-auto block" />
@@ -290,9 +289,8 @@ export default function CaseStudies() {
 
               <motion.dl
                 variants={FADE_UP}
-                className={`grid gap-5 sm:gap-6 mb-12 sm:mb-16 pb-8 sm:pb-12 border-b border-border ${
-                  cs.timeline ? "sm:grid-cols-3" : "sm:grid-cols-2"
-                }`}
+                className={`grid gap-5 sm:gap-6 mb-12 sm:mb-16 pb-8 sm:pb-12 border-b border-border ${cs.timeline ? "sm:grid-cols-3" : "sm:grid-cols-2"
+                  }`}
               >
                 <div>
                   <dt className="text-xs uppercase tracking-wide text-muted-foreground mb-2">Client</dt>
